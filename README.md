@@ -1,52 +1,64 @@
 <h1 align="center">Hi 👋, I'm Humphrey Tuva Ngalla</h1>
 
-<h3 align="center">Full-Stack Software Engineer · React · Django · Kotlin · REST APIs</h3>
+<h3 align="center">Full-Stack Software Engineer · React · Next.js · Django · NestJS · Kotlin</h3>
 
 <p align="center">
-  📍 Nairobi, Kenya 🇰🇪 · Founder & CEO of <a href="https://humphreytuva.netlify.app">Tuva Labs</a><br/>
-  Building production-ready software for businesses and organizations across education, fintech, nonprofit, inventory management, and student services.
+  📍 Nairobi, Kenya 🇰🇪 · Founder of <a href="https://tuvalabs.co.ke">TUVA LABS</a><br/>
+  Building production-ready software for businesses and organisations across education, e-commerce, fintech, nonprofit, and inventory management.
 </p>
 
 ---
 
 ## 👋 About Me
 
-I design and build full-stack software that helps organizations streamline operations, automate workflows, and serve real users — from architecture through deployment and maintenance.
+I design and build full-stack web and mobile software, taking products from requirements and architecture through deployment and ongoing maintenance. I like understanding the people, data, and workflows around a system before I write code.
 
 My experience spans:
-- 🏢 Enterprise web applications & management systems
-- 💳 Fintech solutions & M-Pesa payment integrations
-- 🏠 Student management & booking platforms
-- 📦 Inventory & POS systems
-- 📱 Android mobile applications
-- 🔗 REST APIs & scalable backend systems
+- 🎓 Student platforms and university services (UniDesk)
+- 🛒 Multi-vendor e-commerce marketplaces
+- 💳 M-Pesa payment integrations (STK Push, C2B, callbacks)
+- 📦 Inventory and POS systems
+- 📱 Android applications in Kotlin
+- 🔗 REST APIs, authentication, and scalable backends
 
 ---
 
 ## 🛠️ Tech Stack
 
-### Backend
+### Languages
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?logo=django&logoColor=white)
-![DRF](https://img.shields.io/badge/Django_REST_Framework-092E20?logo=django&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-000000?logo=jsonwebtokens&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?logo=kotlin&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?logo=dart&logoColor=white)
 
 ### Frontend
 ![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white)
 ![TailwindCSS](https://img.shields.io/badge/Tailwind-06B6D4?logo=tailwindcss&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
 
-### Mobile
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?logo=kotlin&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?logo=android&logoColor=white)
+### Backend
+![Django](https://img.shields.io/badge/Django-092E20?logo=django&logoColor=white)
+![DRF](https://img.shields.io/badge/Django_REST_Framework-092E20?logo=django&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?logo=nestjs&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?logo=prisma&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-000000?logo=jsonwebtokens&logoColor=white)
 
-### Databases
+### Mobile
+![Android](https://img.shields.io/badge/Android_(Kotlin)-3DDC84?logo=android&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white)
+
+### Databases & Storage
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?logo=redis&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?logo=supabase&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?logo=firebase&logoColor=black)
+![Cloudflare R2](https://img.shields.io/badge/Cloudflare_R2-F38020?logo=cloudflare&logoColor=white)
 
 ### Payments
 ![M-Pesa](https://img.shields.io/badge/M--Pesa_Daraja-00A651?logoColor=white)
@@ -56,7 +68,6 @@ My experience spans:
 ![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
-![PythonAnywhere](https://img.shields.io/badge/PythonAnywhere-1D9FD7?logoColor=white)
 
 ---
 
@@ -64,10 +75,13 @@ My experience spans:
 
 | Project | Live URL |
 |---|---|
+| 🟢 TUVA LABS | [tuvalabs.co.ke](https://tuvalabs.co.ke) |
+| 🟢 Omora Marketplace | [omoramarketplace.com](https://omoramarketplace.com) |
 | 🟢 Mindfulness Supplies | [mindfulnesssupplies.com](https://mindfulnesssupplies.com) |
 | 🟢 Imarika Foundation | [imarikafoundation.org](https://imarikafoundation.org) |
 | 🟢 SmartSeason | [smartseason-app.netlify.app](https://smartseason-app.netlify.app) |
-| 🟢 8Tech Solutions | [8techsolutions.netlify.app](https://8techsolutions.netlify.app) |
+
+<!-- TODO: add the UniDesk live URL here once you decide to link it publicly -->
 
 ---
 
@@ -75,12 +89,19 @@ My experience spans:
 
 | Project | Description | Stack | Repo | Live |
 |---|---|---|---|---|
-| **Mindfulness Supplies** | Multi-branch inventory & POS for a live business | Django · React · PostgreSQL · 🟢 Production | [GitHub](https://github.com/HumphreyTuva/mindfulness-supplies) | [Live](https://mindfulnesssupplies.com) |
-| **SmartSeason** | Agricultural field operations & analytics platform | Django · React · REST APIs · 🟢 Live | [GitHub](https://github.com/HumphreyTuva/SmartSeason) | [Live](https://smartseason-app.netlify.app) |
-| **8Tech Solutions** | Student services — hostels, marketplace, resources | Django · PostgreSQL · 🔵 Active Dev | [GitHub](https://github.com/HumphreyTuva/8tech-solutions) | [Live](https://8techsolutions.netlify.app) |
-| **PesaIQ** | M-Pesa SMS transaction tracker & budget manager | Kotlin · Android · Room · 🟢 Live | [GitHub](https://github.com/HumphreyTuva/PesaIQ) | — |
+| **UniDesk** | University student platform used by Kenyatta University students: academic resources and past papers, AI assistant, timetable tools, student procedures, registrar letters, support chat, clubs, and a campus marketplace. Built solo. | Next.js · NestJS · Prisma · PostgreSQL · 🟢 Live | — | — |
+| **Omora** | Multi-vendor e-commerce marketplace with seller and admin portals, order management, coupons, and logistics workflows | Next.js · NestJS · Prisma · PostgreSQL · Redis · 🟢 Production | — | [Live](https://omoramarketplace.com) |
+| **Mindfulness Supplies** | Multi-branch inventory, POS, stock transfers, and analytics for a live client business | React · Django REST Framework · SQLite · 🟢 Production | [GitHub](https://github.com/HumphreyTuva/mindfulness-supplies) | [Live](https://mindfulnesssupplies.com) |
+| **PesaIQ** | Android expense and budget tracker that turns M-Pesa SMS messages into categorised transactions, with analytics and CSV export | Kotlin · Android · Room · MVVM · 🟢 v1.0.0 APK release | [GitHub](https://github.com/HumphreyTuva/PesaIQ) | — |
+| **RentTrack** | Rent-management app with M-Pesa Daraja payments, callback verification, duplicate-payment prevention, and reconciliation | M-Pesa Daraja · 🟢 Built | — | — |
+| **WalkLess** | Rental and accommodation platform: listings, applications, image galleries, QR verification, PDF receipts | React · Django · 🔵 In development | — | — |
+| **SmartSeason** | Agricultural field operations and reporting platform | Django REST Framework · React · SQLite · 🟢 Live | [GitHub](https://github.com/HumphreyTuva/SmartSeason) | [Live](https://smartseason-app.netlify.app) |
 | **Imarika Foundation** | Platform for a live mission-driven organisation | Django · React · PostgreSQL · 🟢 Production | [GitHub](https://github.com/HumphreyTuva/Imarika) | [Live](https://imarikafoundation.org) |
-| **Hope Educators** | School management & information platform | Django · Python · 🟢 Completed | [GitHub](https://github.com/HumphreyTuva/hope-educators) | — |
+| **Hope Educators** | School management and information platform | Django · Python · 🟢 Completed | [GitHub](https://github.com/HumphreyTuva/hope-educators) | — |
+
+<!-- TODO: add repo links for UniDesk, Omora, RentTrack and WalkLess if those repositories are public -->
+
+**Also built:** Multi-Branch Inventory ERP (Django · React · PostgreSQL) · standalone M-Pesa STK Push module (React · Django) · KUCU Reconciliation (bank statement processing and reporting)
 
 ---
 
@@ -100,7 +121,7 @@ System Design · Cloud Deployment · AI-Assisted Engineering
 
 ## 🤝 Open To
 
-Full-time and contract Software Engineering roles · Backend & API development · Fintech and M-Pesa integration projects · Remote opportunities
+Full-time, part-time, and contract Software Engineering roles · Backend and API development · M-Pesa and payment integration projects · Remote opportunities
 
 ---
 
@@ -111,8 +132,12 @@ Full-time and contract Software Engineering roles · Backend & API development �
     <img src="https://img.shields.io/badge/LinkedIn-humphrey--tuva-0A66C2?logo=linkedin&logoColor=white"/>
   </a>
   &nbsp;
-  <a href="https://humphreytuva.netlify.app">
-    <img src="https://img.shields.io/badge/Portfolio-humphreytuva.netlify.app-FF6B35?logo=netlify&logoColor=white"/>
+  <a href="https://humphrey.tuvalabs.co.ke">
+    <img src="https://img.shields.io/badge/Portfolio-humphrey.tuvalabs.co.ke-FF6B35"/>
+  </a>
+  &nbsp;
+  <a href="https://tuvalabs.co.ke">
+    <img src="https://img.shields.io/badge/TUVA_LABS-tuvalabs.co.ke-1A56DB"/>
   </a>
   &nbsp;
   <a href="mailto:humphreytuva2001@gmail.com">
