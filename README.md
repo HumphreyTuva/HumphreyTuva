@@ -81,7 +81,6 @@ My experience spans:
 | 🟢 Omora Marketplace | [omoramarketplace.com](https://omoramarketplace.com) |
 | 🟢 Mindfulness Supplies | [mindfulnesssupplies.com](https://mindfulnesssupplies.com) |
 | 🟢 Imarika Foundation | [imarikafoundation.org](https://imarikafoundation.org) |
-| 🟢 SmartSeason | [smartseason-app.netlify.app](https://smartseason-app.netlify.app) |
 
 ---
 
