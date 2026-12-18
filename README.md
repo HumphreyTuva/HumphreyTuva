@@ -97,7 +97,6 @@ My experience spans:
 | **RentTrack** | Rent-management app with M-Pesa Daraja payments, callback verification, duplicate-payment prevention, and reconciliation | M-Pesa Daraja · 🟢 Built | — | — |
 | **WalkLess** | Rental and accommodation platform: listings, applications, image galleries, QR verification, PDF receipts | React · Django · 🔵 In development | — | — |
 | **AMOXHomes** | Housing and settlement platform for students and professionals in Malindi and Kilifi, Kenya | React · Django REST Framework · 🟢 Live | — | [Live](https://amoxhomes.com) |
-| **SmartSeason** | Agricultural field operations and reporting platform | Django REST Framework · React · SQLite · 🟢 Live | [GitHub](https://github.com/HumphreyTuva/SmartSeason) | [Live](https://smartseason-app.netlify.app) |
 | **Imarika Foundation** | Platform for a live mission-driven organisation | Django · React · PostgreSQL · 🟢 Production | [GitHub](https://github.com/HumphreyTuva/Imarika) | [Live](https://imarikafoundation.org) |
 | **Hope Educators** | School management and information platform | Django · Python · 🟢 Completed | [GitHub](https://github.com/HumphreyTuva/hope-educators) | — |
 
