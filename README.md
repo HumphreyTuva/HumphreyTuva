@@ -75,13 +75,12 @@ My experience spans:
 
 | Project | Live URL |
 |---|---|
+| 🟢 UniDesk | [unidesk.co.ke](https://unidesk.co.ke) |
 | 🟢 TUVA LABS | [tuvalabs.co.ke](https://tuvalabs.co.ke) |
 | 🟢 Omora Marketplace | [omoramarketplace.com](https://omoramarketplace.com) |
 | 🟢 Mindfulness Supplies | [mindfulnesssupplies.com](https://mindfulnesssupplies.com) |
 | 🟢 Imarika Foundation | [imarikafoundation.org](https://imarikafoundation.org) |
 | 🟢 SmartSeason | [smartseason-app.netlify.app](https://smartseason-app.netlify.app) |
-
-<!-- TODO: add the UniDesk live URL here once you decide to link it publicly -->
 
 ---
 
@@ -89,7 +88,7 @@ My experience spans:
 
 | Project | Description | Stack | Repo | Live |
 |---|---|---|---|---|
-| **UniDesk** | University student platform used by Kenyatta University students: academic resources and past papers, AI assistant, timetable tools, student procedures, registrar letters, support chat, clubs, and a campus marketplace. Built solo. | Next.js · NestJS · Prisma · PostgreSQL · 🟢 Live | — | — |
+| **UniDesk** | Independent student platform used by Kenyatta University students: academic resources and past papers, AI assistant, timetable tools, student procedures, registrar letters, support chat, clubs, and a campus marketplace. Built solo. | Next.js · NestJS · Prisma · PostgreSQL · 🟢 Live | — | [Live](https://unidesk.co.ke) |
 | **Omora** | Multi-vendor e-commerce marketplace with seller and admin portals, order management, coupons, and logistics workflows | Next.js · NestJS · Prisma · PostgreSQL · Redis · 🟢 Production | — | [Live](https://omoramarketplace.com) |
 | **Mindfulness Supplies** | Multi-branch inventory, POS, stock transfers, and analytics for a live client business | React · Django REST Framework · SQLite · 🟢 Production | [GitHub](https://github.com/HumphreyTuva/mindfulness-supplies) | [Live](https://mindfulnesssupplies.com) |
 | **PesaIQ** | Android expense and budget tracker that turns M-Pesa SMS messages into categorised transactions, with analytics and CSV export | Kotlin · Android · Room · MVVM · 🟢 v1.0.0 APK release | [GitHub](https://github.com/HumphreyTuva/PesaIQ) | — |
