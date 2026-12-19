@@ -1,147 +1,230 @@
-<h1 align="center">Hi 👋, I'm Humphrey Tuva Ngalla</h1>
+% ============================================================
+% Humphrey Tuva Ngalla - Software Engineering CV (merged)
+% Compiler: pdflatex
+% ============================================================
+\documentclass[10pt,a4paper]{article}
 
-<h3 align="center">Full-Stack Software Engineer · React · Next.js · Django · NestJS · Kotlin</h3>
+\usepackage[a4paper,top=1.25cm,bottom=1.25cm,left=1.8cm,right=1.8cm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{parskip}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\usepackage{xcolor}
+\usepackage{needspace}
 
-<p align="center">
-  📍 Nairobi, Kenya 🇰🇪 · Founder of <a href="https://tuvalabs.co.ke">TUVA LABS</a><br/>
-  Building production-ready software for businesses and organisations across education, e-commerce, fintech, nonprofit, and inventory management.
-</p>
+\definecolor{accent}{HTML}{1A56DB}
+\definecolor{dark}{HTML}{12122A}
+\definecolor{mid}{HTML}{4A4A6A}
+\definecolor{soft}{HTML}{6B7280}
+\definecolor{headerbg}{HTML}{EEF3FD}
 
----
+\hypersetup{
+  colorlinks=true, urlcolor=accent, linkcolor=accent,
+  pdftitle={Humphrey Tuva Ngalla - Software Engineer CV},
+  pdfauthor={Humphrey Tuva Ngalla}
+}
 
-## 👋 About Me
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
 
-I design and build full-stack web and mobile software, taking products from requirements and architecture through deployment and ongoing maintenance. I like understanding the people, data, and workflows around a system before I write code.
+\titleformat{\section}
+  {\normalsize\bfseries\color{accent}}{}{0em}{\MakeUppercase}
+  [\vspace{1pt}\textcolor{accent}{\titlerule[0.9pt]}\vspace{3pt}]
+\titlespacing{\section}{0pt}{6pt}{3pt}
 
-My experience spans:
-- 🎓 Student platforms and university services (UniDesk)
-- 🛒 Multi-vendor e-commerce marketplaces
-- 💳 M-Pesa payment integrations (STK Push, C2B, callbacks)
-- 📦 Inventory and POS systems
-- 📱 Android applications in Kotlin
-- 🔗 REST APIs, authentication, and scalable backends
+\newenvironment{cvlist}{%
+  \begin{itemize}[leftmargin=1.1em,itemsep=0.5pt,parsep=0pt,topsep=2pt,
+    label={\textcolor{accent}{\footnotesize$\bullet$}}]%
+}{\end{itemize}}
 
----
+\newcommand{\jobentry}[4]{%
+  {\small\textbf{\color{dark}#1}}\hfill{\footnotesize\color{accent}\textbf{#4}}\\[-1pt]
+  {\footnotesize\textbf{\color{mid}#2}\ \textcolor{soft}{·}\ \textcolor{soft}{#3}}%
+}
 
-## 🛠️ Tech Stack
+\newcommand{\projentry}[2]{%
+  \textbf{\small\color{dark}#1}\ {\color{soft}\footnotesize|\ }{\footnotesize\color{accent}#2}%
+}
 
-### Languages
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?logo=kotlin&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?logo=dart&logoColor=white)
+\newcommand{\skillrow}[2]{%
+  \hangindent=3.0cm \hangafter=1 \noindent
+  \makebox[3.0cm][l]{\footnotesize\textbf{\color{mid}#1}}%
+  {\footnotesize\color{dark}#2}\par\vspace{2.5pt}%
+}
 
-### Frontend
-![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/Tailwind-06B6D4?logo=tailwindcss&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
+\newcommand{\minorproj}[3]{%
+  \hangindent=0.6em \hangafter=1 \noindent
+  {\footnotesize\textbf{\color{dark}#1}\ \textcolor{soft}{|}\ \textcolor{accent}{#2}\ \textcolor{soft}{--}\ \color{mid}#3}\par\vspace{2.5pt}%
+}
 
-### Backend
-![Django](https://img.shields.io/badge/Django-092E20?logo=django&logoColor=white)
-![DRF](https://img.shields.io/badge/Django_REST_Framework-092E20?logo=django&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?logo=nestjs&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?logo=prisma&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-000000?logo=jsonwebtokens&logoColor=white)
+\begin{document}
 
-### Mobile
-![Android](https://img.shields.io/badge/Android_(Kotlin)-3DDC84?logo=android&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white)
+% ---------- HEADER ----------
+\colorbox{headerbg}{%
+  \begin{minipage}{\dimexpr\linewidth-2\fboxsep}
+    \vspace{6pt}
+    \begin{center}
+      {\fontsize{23}{27}\selectfont\bfseries\color{dark}HUMPHREY TUVA NGALLA}\\[3pt]
+      {\small\bfseries\color{accent}Full-Stack Software Engineer\ \textbar\ Founder, TUVA LABS}\\[2pt]
+      {\scriptsize\color{mid}Web \& Mobile Engineering\ \textbullet\ Backend Systems\ \textbullet\ API Integrations\ \textbullet\ Cloud Deployment}\\[5pt]
+      {\footnotesize\color{mid}
+        \textbf{Nairobi, Kenya}\ \textbar\ \textbf{+254 113 631 232}\ \textbar\
+        \href{mailto:humphreytuva2001@gmail.com}{humphreytuva2001@gmail.com}\\[2pt]
+        \href{https://www.linkedin.com/in/humphrey-tuva/}{linkedin.com/in/humphrey-tuva}\ \textbar\
+        \href{https://github.com/HumphreyTuva}{github.com/HumphreyTuva}\ \textbar\
+        \href{https://humphrey.tuvalabs.co.ke}{humphrey.tuvalabs.co.ke}\ \textbar\
+        \href{https://tuvalabs.co.ke}{tuvalabs.co.ke}}
+    \end{center}
+    \vspace{2pt}
+    \noindent\textcolor{accent}{\rule{\linewidth}{0.6pt}}
+    \vspace{3pt}
+    \begin{center}
+      {\small\bfseries\color{accent}3+ Years}{\tiny\color{soft}\ Building Software}
+      \quad\textcolor{accent!40}{|}\quad
+      {\small\bfseries\color{accent}Founder}{\tiny\color{soft}\ TUVA LABS}
+      \quad\textcolor{accent!40}{|}\quad
+      {\small\bfseries\color{accent}Web + Mobile}{\tiny\color{soft}\ Engineering}
+      \quad\textcolor{accent!40}{|}\quad
+      {\small\bfseries\color{accent}UniDesk}{\tiny\color{soft}\ Live, Used by Students}
+    \end{center}
+    \vspace{3pt}
+  \end{minipage}%
+}
 
-### Databases & Storage
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?logo=redis&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?logo=supabase&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?logo=firebase&logoColor=black)
-![Cloudflare R2](https://img.shields.io/badge/Cloudflare_R2-F38020?logo=cloudflare&logoColor=white)
+\vspace{3pt}
 
-### Payments
-![M-Pesa](https://img.shields.io/badge/M--Pesa_Daraja-00A651?logoColor=white)
+% ---------- SUMMARY ----------
+\section{Professional Summary}
 
-### Tools & Infrastructure
-![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
+{\small\color{mid}
+Full-Stack Software Engineer and Founder of \textbf{TUVA LABS}, with experience designing,
+developing, deploying and maintaining web and mobile applications. Skilled in
+\textbf{React, Next.js, Python, Django REST Framework, Node.js, NestJS, PostgreSQL} and
+\textbf{Android development with Kotlin}. Experienced in system architecture, REST API
+development, database design, M-Pesa integrations, authentication, cloud deployment and
+production support. Combines hands-on engineering with product development and client
+delivery, taking software from requirements through implementation and ongoing maintenance.}
 
----
+% ---------- SKILLS ----------
+\section{Technical Skills}
 
-## 🌍 Live Deployments
+\skillrow{Languages}{Python \quad TypeScript \quad JavaScript \quad Kotlin \quad Dart \quad SQL \quad (also PHP, Java, C, C++)}
+\skillrow{Frontend}{React \quad Next.js \quad Tailwind CSS \quad Framer Motion \quad HTML5 \quad CSS3}
+\skillrow{Backend}{Django \quad Django REST Framework \quad Node.js \quad NestJS \quad Prisma \quad REST APIs \quad JWT Authentication}
+\skillrow{Mobile}{Android (Kotlin) \quad MVVM \quad Coroutines \& Flow \quad WorkManager \quad Room \quad Flutter (Dart)}
+\skillrow{Databases}{PostgreSQL \quad MySQL \quad SQLite \quad Redis \quad Supabase \quad Firebase}
+\skillrow{Integrations}{M-Pesa Daraja (STK Push, C2B, callbacks) \quad AI assistants \quad Google OAuth \quad SMS \quad Cloudflare R2}
+\skillrow{Infrastructure}{Linux \quad Docker \quad Git \quad GitHub \quad Domains \& DNS \quad Cloud deployment}
+\skillrow{Practices}{System architecture \quad Database design \quad Testing \quad Debugging \quad WebSockets \quad Documentation}
 
-| Project | Live URL |
-|---|---|
-| 🟢 UniDesk | [unidesk.co.ke](https://unidesk.co.ke) |
-| 🟢 Omora Marketplace | [omoramarketplace.com](https://omoramarketplace.com) |
-| 🟢 Imarika Foundation | [imarikafoundation.org](https://imarikafoundation.org) |
-| 🟢 TUVA LABS | [tuvalabs.co.ke](https://tuvalabs.co.ke) |
-| 🟢 AMOXHomes | [amoxhomes.com](https://amoxhomes.com) |
-| 🟢 Mindfulness Supplies | [mindfulnesssupplies.com](https://mindfulnesssupplies.com) |
-| 🟢 Hussein The Plug | [husseintheplug.com](https://husseintheplug.com) |
+% ---------- EXPERIENCE ----------
+\section{Experience}
 
----
+\jobentry{Founder \& Full-Stack Software Engineer}{TUVA LABS}{Nairobi, Kenya}{2023 -- Present}
+\begin{cvlist}
+  \item Lead the design and delivery of custom websites, web applications, mobile applications and business software for clients and independent product initiatives.
+  \item Gather requirements, scope projects, prepare technical proposals and estimates, and manage implementation through deployment and ongoing maintenance.
+  \item Architect and develop full-stack systems, including database models, REST APIs, authentication, authorisation, administrative interfaces and third-party integrations.
+  \item Integrate M-Pesa STK Push, C2B and callback handling, live in production across UniDesk, Omora and client platforms, and add AI assistants to products.
+  \item Manage application deployment, hosting, domains, DNS, environment configuration, Docker and production troubleshooting across client and product systems.
+\end{cvlist}
 
-## 📦 Featured Projects
+\vspace{3pt}
 
-| Project | Description | Stack | Repo | Live |
-|---|---|---|---|---|
-| **UniDesk** | Independent student platform used by Kenyatta University students: academic resources and past papers, AI assistant, timetable tools, student procedures, registrar letters, support chat, clubs, campus marketplace, and M-Pesa STK Push payments. Built solo. | Next.js · NestJS · Prisma · PostgreSQL · 🟢 Live | [GitHub (private)](https://github.com/HumphreyTuva/unidesk) | [Live](https://unidesk.co.ke) |
-| **Omora** | Multi-vendor e-commerce marketplace with seller and admin portals, order management, coupons, logistics workflows, and live M-Pesa STK Push payments | Next.js · NestJS · Prisma · PostgreSQL · Redis · 🟢 Production | [GitHub](https://github.com/HumphreyTuva/omora) | [Live](https://omoramarketplace.com) |
-| **Mindfulness Supplies** | Multi-branch inventory, POS, stock transfers, and analytics for a live client business | React · Django REST Framework · SQLite · 🟢 Production | [GitHub](https://github.com/HumphreyTuva/mindfulness-supplies) | [Live](https://mindfulnesssupplies.com) |
-| **Clock It Jewellery** | Jewellery and watch store: M-Pesa till (STK Push) and cash checkout, Google sign-in, real-time chat, custom admin dashboard, back-in-stock email alerts, installable PWA; 28 backend tests | React · Vite · Django REST Framework · Channels (WebSockets) · 🟢 Built | [GitHub](https://github.com/HumphreyTuva/clockit-jewellery) | — |
-| **Moreala** | Mobile study app using the Method of Loci: students capture stop-by-stop photo walkthroughs of campus spaces with pinned notes, flashcards, and spaced repetition; M-Pesa STK Push payments | Flutter · Supabase · Cloudflare R2 · 🟢 Built | [GitHub](https://github.com/HumphreyTuva/moreala) | — |
-| **PesaIQ** | Android expense and budget tracker that turns M-Pesa SMS messages into categorised transactions, with analytics and CSV export | Kotlin · Android · Room · MVVM · 🟢 v1.0.0 APK release | [GitHub](https://github.com/HumphreyTuva/pesaiq) | — |
-| **RentTrack** | Rent-management app with M-Pesa Daraja payments, callback verification, duplicate-payment prevention, and reconciliation | M-Pesa Daraja · 🟢 Built | [GitHub](https://github.com/HumphreyTuva/renttrack) | — |
-| **WalkLess** | Rental and accommodation platform: listings, applications, image galleries, QR verification, PDF receipts | React · Django · 🔵 In development | [GitHub](https://github.com/HumphreyTuva/walkless) | — |
-| **AMOXHomes** | Housing and settlement platform for students and professionals in Malindi and Kilifi, Kenya | React · Django REST Framework · 🟢 Live | [GitHub](https://github.com/HumphreyTuva/amoxhomes-platform) | [Live](https://amoxhomes.com) |
-| **SmartSeason** | Agricultural field operations and reporting platform | Django REST Framework · React · SQLite · 🟢 Live | [GitHub](https://github.com/HumphreyTuva/smartseason) | [Live](https://smartseason-app.netlify.app) |
-| **Imarika Foundation** | Platform for a live mission-driven organisation | Django · React · PostgreSQL · 🟢 Production | [GitHub (private)](https://github.com/HumphreyTuva/imarika-foundation) | [Live](https://imarikafoundation.org) |
-| **Hope Educators** | School management and information platform | Django · Python · 🟢 Completed | [GitHub](https://github.com/HumphreyTuva/hope-educators) | — |
+\jobentry{Full-Stack Web Developer}{Imarika Foundation}{Nairobi, Kenya}{June 2025 -- Present}
+\begin{cvlist}
+  \item Develop and maintain the organisation's React/Django web platform, resolving frontend issues, backend errors and API problems.
+  \item Build responsive leadership dashboards that improve reporting clarity and accessibility for non-technical staff.
+\end{cvlist}
 
-**Also built:** Multi-Branch Inventory ERP (Django · React · PostgreSQL) · standalone M-Pesa STK Push module (React · Django) · KUCU Reconciliation (bank statement processing and reporting)
+% ---------- PROJECTS ----------
+\Needspace{9\baselineskip}
+\section{Key Projects}
 
----
+\Needspace{5\baselineskip}
+\projentry{UniDesk: University Student Platform}{Next.js \textbullet\ NestJS \textbullet\ Prisma \textbullet\ PostgreSQL \textbullet\ \href{https://unidesk.co.ke}{unidesk.co.ke}}
+\begin{cvlist}
+  \item Independent student platform built as the sole developer, handling architecture, frontend and backend. Live and actively used by Kenyatta University students.
+  \item Evolved from an earlier student-services product into a broader student help centre.
+  \item Includes academic resources and past papers, an AI assistant, timetable tools, student procedures, registrar letters, support chat, clubs, a campus marketplace and M-Pesa STK Push payments.
+\end{cvlist}
 
-## 📊 GitHub Stats
+\vspace{2pt}
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=HumphreyTuva&theme=tokyonight&hide_border=true"/>
-</p>
+\Needspace{5\baselineskip}
+\projentry{Omora: Multi-Vendor E-Commerce Marketplace}{Next.js \textbullet\ NestJS \textbullet\ Prisma \textbullet\ PostgreSQL \textbullet\ Redis}
+\begin{cvlist}
+  \item Production-deployed marketplace with seller and administrative interfaces, order management, coupons, logistics workflows and live M-Pesa STK Push payments, built on a modular backend and relational data model.
+\end{cvlist}
+{\footnotesize\href{https://omoramarketplace.com}{omoramarketplace.com}}\par\vspace{3pt}
 
----
+\vspace{2pt}
 
-## 🌱 Currently Exploring
+\Needspace{5\baselineskip}
+\projentry{Mindfulness Supplies Management System}{React \textbullet\ Django REST Framework \textbullet\ SQLite}
+\begin{cvlist}
+  \item Client system supporting multi-branch inventory, point of sale, stock transfers, analytics and role-based access. Deployed and in operational use across branches.
+\end{cvlist}
 
-System Design · Cloud Deployment · AI-Assisted Engineering
+\vspace{2pt}
 
----
+\Needspace{5\baselineskip}
+\projentry{PesaIQ: Expense \& Budget Tracker}{Kotlin \textbullet\ Android \textbullet\ Room \textbullet\ MVVM}
+\begin{cvlist}
+  \item Android app (v1.0.0 released as an APK on GitHub) that turns M-Pesa SMS messages into categorised transactions, with budgeting, spending analytics and CSV export.
+  \item Built with MVVM, Room, Coroutines and WorkManager for background processing.
+\end{cvlist}
 
-## 🤝 Open To
+\vspace{2pt}
 
-Full-time, part-time, and contract Software Engineering roles · Backend and API development · M-Pesa and payment integration projects · Remote opportunities
+\Needspace{5\baselineskip}
+\projentry{RentTrack: Rent Management}{M-Pesa Daraja \textbullet\ Payments}
+\begin{cvlist}
+  \item Rent-management application with M-Pesa Daraja payments (STK Push, C2B), callback verification and duplicate-payment prevention.
+  \item Handles transaction processing and reconciliation of tenant payments against rent due.
+\end{cvlist}
 
----
+\vspace{2pt}
 
-## 📫 Get In Touch
+\Needspace{5\baselineskip}
+\projentry{WalkLess: Rental \& Accommodation Platform}{React \textbullet\ Django\ \ \textbullet\ \ In development}
+\begin{cvlist}
+  \item Current project, successor to an earlier rental platform: accommodation listings, applications, image galleries, QR verification and PDF receipts.
+\end{cvlist}
 
-<p align="center">
-  <a href="https://linkedin.com/in/humphrey-tuva">
-    <img src="https://img.shields.io/badge/LinkedIn-humphrey--tuva-0A66C2?logo=linkedin&logoColor=white"/>
-  </a>
-  &nbsp;
-  <a href="https://humphrey.tuvalabs.co.ke">
-    <img src="https://img.shields.io/badge/Portfolio-humphrey.tuvalabs.co.ke-FF6B35"/>
-  </a>
-  &nbsp;
-  <a href="https://tuvalabs.co.ke">
-    <img src="https://img.shields.io/badge/TUVA_LABS-tuvalabs.co.ke-1A56DB"/>
-  </a>
-  &nbsp;
-  <a href="mailto:humphreytuva2001@gmail.com">
-    <img src="https://img.shields.io/badge/Email-humphreytuva2001@gmail.com-D14836?logo=gmail&logoColor=white"/>
-  </a>
-</p>
+% ---------- ADDITIONAL ----------
+\section{Additional Projects}
+
+\minorproj{Multi-Branch Inventory ERP}{Django \textbullet\ React \textbullet\ PostgreSQL}{Inventory and sales management with role-based access across multiple branches, with queries optimised for concurrent transactions.}
+\minorproj{SmartSeason: Agricultural Operations Platform}{React \textbullet\ Django REST Framework \textbullet\ SQLite}{Field operations platform with reporting, evidence capture, operational dashboards and data export.}
+\minorproj{Clock It Jewellery}{React \textbullet\ Vite \textbullet\ Django REST Framework \textbullet\ Channels}{Jewellery and watch store with M-Pesa till (STK Push) and cash checkout, Google sign-in, real-time chat over WebSockets, a custom admin dashboard, back-in-stock email alerts and an installable PWA. Backend covered by 28 automated tests.}
+\minorproj{Campaign Website \& Dashboard}{React \textbullet\ Vite \textbullet\ Tailwind CSS \textbullet\ Django REST Framework}{Live campaign site for a political candidate with M-Pesa STK Push donations and a staff dashboard for content and consent-based supporter records.}
+\minorproj{Moreala: Spatial Study App}{Flutter \textbullet\ Supabase \textbullet\ Cloudflare R2}{Mobile study app using the Method of Loci: students capture stop-by-stop photo walkthroughs of campus spaces with pinned notes, flashcards and spaced repetition. Supabase (row-level security, edge functions), R2 media storage and M-Pesa STK Push payments.}
+\minorproj{AMOXHomes Platform}{React \textbullet\ Django REST Framework}{Live housing and settlement platform for students and professionals in Malindi and Kilifi, Kenya: \href{https://amoxhomes.com}{amoxhomes.com}.}
+\minorproj{M-Pesa Integration Module}{React \textbullet\ Django}{Standalone STK Push module with asynchronous callbacks, payment verification and duplicate-payment protection.}
+\minorproj{KUCU Reconciliation}{Financial Reconciliation}{Processes bank statements, categorises transactions and prepares financial reports.}
+\minorproj{Hope Educators Management System}{Django}{School information and content management platform.}
+
+% ---------- EDUCATION ----------
+\section{Education}
+
+{\small\textbf{\color{dark}BSc Mathematics \& Computer Science}}\hfill{\footnotesize\color{accent}\textbf{Kenyatta University, Nairobi}}
+
+% ---------- LEADERSHIP ----------
+\section{Leadership}
+
+\begin{cvlist}
+  \item \textbf{Overall Class Representative}, Kenyatta University: represented 200+ students and liaised with faculty.
+  \item \textbf{Treasurer}, Information Communication Committee (ICC): managed budgeting and finances for campus ICT activities.
+  \item \textbf{Assets Manager}, KUCU: managed inventory and resources for a 500+ member organisation.
+\end{cvlist}
+
+\vspace{2pt}
+{\color{accent}\rule{\linewidth}{0.8pt}}
+\vspace{1pt}
+\noindent\hfill{\footnotesize\color{soft}Open to full-time, part-time and contract opportunities\quad\textbullet\quad References available on request}\hfill\mbox{}\par
+
+\end{document}
