@@ -1,27 +1,157 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 150" width="1000" height="150" role="img" aria-label="Open to full-time, part-time and contract work. humphrey.tuvalabs.co.ke" xmlns:c2pa="http://c2pa.org/manifest">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0a1230"/><stop offset="0.55" stop-color="#0d2466"/><stop offset="1" stop-color="#1a56db"/>
-    </linearGradient>
-    <radialGradient id="orb1"><stop offset="0" stop-color="#5fa2ff" stop-opacity=".55"/><stop offset="1" stop-color="#5fa2ff" stop-opacity="0"/></radialGradient>
-    <radialGradient id="orb2"><stop offset="0" stop-color="#22d3ee" stop-opacity=".4"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></radialGradient>
-    <clipPath id="clip"><rect width="1000" height="150" rx="14"/></clipPath>
-  </defs>
-  <style>
-    .w1{animation:sw 18s linear infinite}
-    .w2{animation:sw 26s linear infinite reverse}
-    .w3{animation:sw 34s linear infinite}
-    @keyframes sw{from{transform:translateX(0)}to{transform:translateX(-1000px)}}
-    .p{animation:pulse 3.2s ease-in-out infinite}
-    @keyframes pulse{0%,100%{opacity:.75}50%{opacity:1}}
-    @media (prefers-reduced-motion:reduce){*{animation:none!important}}
-  </style>
-  <g clip-path="url(#clip)">
-    <rect width="1000" height="150" fill="url(#bg)"/>
-    <path class="w3" d="M0,99.6 L10,99.9 L20,100.1 L30,100.4 L40,100.5 L50,100.7 L60,100.8 L70,100.9 L80,101.0 L90,101.0 L100,101.0 L110,100.9 L120,100.8 L130,100.7 L140,100.6 L150,100.4 L160,100.2 L170,99.9 L180,99.6 L190,99.3 L200,99.0 L210,98.6 L220,98.2 L230,97.8 L240,97.3 L250,96.9 L260,96.4 L270,95.9 L280,95.4 L290,94.8 L300,94.3 L310,93.7 L320,93.2 L330,92.6 L340,92.0 L350,91.5 L360,90.9 L370,90.4 L380,89.8 L390,89.3 L400,88.7 L410,88.2 L420,87.7 L430,87.2 L440,86.7 L450,86.3 L460,85.9 L470,85.5 L480,85.1 L490,84.7 L500,84.4 L510,84.1 L520,83.9 L530,83.6 L540,83.5 L550,83.3 L560,83.2 L570,83.1 L580,83.0 L590,83.0 L600,83.0 L610,83.1 L620,83.2 L630,83.3 L640,83.4 L650,83.6 L660,83.8 L670,84.1 L680,84.4 L690,84.7 L700,85.0 L710,85.4 L720,85.8 L730,86.2 L740,86.7 L750,87.1 L760,87.6 L770,88.1 L780,88.6 L790,89.2 L800,89.7 L810,90.3 L820,90.8 L830,91.4 L840,92.0 L850,92.5 L860,93.1 L870,93.6 L880,94.2 L890,94.7 L900,95.3 L910,95.8 L920,96.3 L930,96.8 L940,97.3 L950,97.7 L960,98.1 L970,98.5 L980,98.9 L990,99.3 L1000,99.6 L1010,99.9 L1020,100.1 L1030,100.4 L1040,100.5 L1050,100.7 L1060,100.8 L1070,100.9 L1080,101.0 L1090,101.0 L1100,101.0 L1110,100.9 L1120,100.8 L1130,100.7 L1140,100.6 L1150,100.4 L1160,100.2 L1170,99.9 L1180,99.6 L1190,99.3 L1200,99.0 L1210,98.6 L1220,98.2 L1230,97.8 L1240,97.3 L1250,96.9 L1260,96.4 L1270,95.9 L1280,95.4 L1290,94.8 L1300,94.3 L1310,93.7 L1320,93.2 L1330,92.6 L1340,92.0 L1350,91.5 L1360,90.9 L1370,90.4 L1380,89.8 L1390,89.3 L1400,88.7 L1410,88.2 L1420,87.7 L1430,87.2 L1440,86.7 L1450,86.3 L1460,85.9 L1470,85.5 L1480,85.1 L1490,84.7 L1500,84.4 L1510,84.1 L1520,83.9 L1530,83.6 L1540,83.5 L1550,83.3 L1560,83.2 L1570,83.1 L1580,83.0 L1590,83.0 L1600,83.0 L1610,83.1 L1620,83.2 L1630,83.3 L1640,83.4 L1650,83.6 L1660,83.8 L1670,84.1 L1680,84.4 L1690,84.7 L1700,85.0 L1710,85.4 L1720,85.8 L1730,86.2 L1740,86.7 L1750,87.1 L1760,87.6 L1770,88.1 L1780,88.6 L1790,89.2 L1800,89.7 L1810,90.3 L1820,90.8 L1830,91.4 L1840,92.0 L1850,92.5 L1860,93.1 L1870,93.6 L1880,94.2 L1890,94.7 L1900,95.3 L1910,95.8 L1920,96.3 L1930,96.8 L1940,97.3 L1950,97.7 L1960,98.1 L1970,98.5 L1980,98.9 L1990,99.3 L2000,99.6 L2000,150 L0,150 Z" fill="#ffffff" fill-opacity=".05"/>
-    <path class="w2" d="M0,104.5 L10,103.0 L20,101.5 L30,100.1 L40,98.7 L50,97.4 L60,96.2 L70,95.1 L80,94.1 L90,93.4 L100,92.8 L110,92.3 L120,92.1 L130,92.0 L140,92.1 L150,92.4 L160,92.9 L170,93.6 L180,94.4 L190,95.4 L200,96.5 L210,97.8 L220,99.1 L230,100.5 L240,102.0 L250,103.5 L260,105.0 L270,106.5 L280,107.9 L290,109.3 L300,110.6 L310,111.8 L320,112.9 L330,113.9 L340,114.6 L350,115.2 L360,115.7 L370,115.9 L380,116.0 L390,115.9 L400,115.6 L410,115.1 L420,114.4 L430,113.6 L440,112.6 L450,111.5 L460,110.2 L470,108.9 L480,107.5 L490,106.0 L500,104.5 L510,103.0 L520,101.5 L530,100.1 L540,98.7 L550,97.4 L560,96.2 L570,95.1 L580,94.1 L590,93.4 L600,92.8 L610,92.3 L620,92.1 L630,92.0 L640,92.1 L650,92.4 L660,92.9 L670,93.6 L680,94.4 L690,95.4 L700,96.5 L710,97.8 L720,99.1 L730,100.5 L740,102.0 L750,103.5 L760,105.0 L770,106.5 L780,107.9 L790,109.3 L800,110.6 L810,111.8 L820,112.9 L830,113.9 L840,114.6 L850,115.2 L860,115.7 L870,115.9 L880,116.0 L890,115.9 L900,115.6 L910,115.1 L920,114.4 L930,113.6 L940,112.6 L950,111.5 L960,110.2 L970,108.9 L980,107.5 L990,106.0 L1000,104.5 L1010,103.0 L1020,101.5 L1030,100.1 L1040,98.7 L1050,97.4 L1060,96.2 L1070,95.1 L1080,94.1 L1090,93.4 L1100,92.8 L1110,92.3 L1120,92.1 L1130,92.0 L1140,92.1 L1150,92.4 L1160,92.9 L1170,93.6 L1180,94.4 L1190,95.4 L1200,96.5 L1210,97.8 L1220,99.1 L1230,100.5 L1240,102.0 L1250,103.5 L1260,105.0 L1270,106.5 L1280,107.9 L1290,109.3 L1300,110.6 L1310,111.8 L1320,112.9 L1330,113.9 L1340,114.6 L1350,115.2 L1360,115.7 L1370,115.9 L1380,116.0 L1390,115.9 L1400,115.6 L1410,115.1 L1420,114.4 L1430,113.6 L1440,112.6 L1450,111.5 L1460,110.2 L1470,108.9 L1480,107.5 L1490,106.0 L1500,104.5 L1510,103.0 L1520,101.5 L1530,100.1 L1540,98.7 L1550,97.4 L1560,96.2 L1570,95.1 L1580,94.1 L1590,93.4 L1600,92.8 L1610,92.3 L1620,92.1 L1630,92.0 L1640,92.1 L1650,92.4 L1660,92.9 L1670,93.6 L1680,94.4 L1690,95.4 L1700,96.5 L1710,97.8 L1720,99.1 L1730,100.5 L1740,102.0 L1750,103.5 L1760,105.0 L1770,106.5 L1780,107.9 L1790,109.3 L1800,110.6 L1810,111.8 L1820,112.9 L1830,113.9 L1840,114.6 L1850,115.2 L1860,115.7 L1870,115.9 L1880,116.0 L1890,115.9 L1900,115.6 L1910,115.1 L1920,114.4 L1930,113.6 L1940,112.6 L1950,111.5 L1960,110.2 L1970,108.9 L1980,107.5 L1990,106.0 L2000,104.5 L2000,150 L0,150 Z" fill="#ffffff" fill-opacity=".07"/>
-    <path class="w1" d="M0,106.4 L10,106.6 L20,106.8 L30,107.1 L40,107.4 L50,107.8 L60,108.1 L70,108.5 L80,109.0 L90,109.4 L100,109.9 L110,110.4 L120,111.0 L130,111.5 L140,112.1 L150,112.7 L160,113.3 L170,113.9 L180,114.5 L190,115.1 L200,115.7 L210,116.4 L220,117.0 L230,117.6 L240,118.2 L250,118.8 L260,119.4 L270,120.0 L280,120.6 L290,121.1 L300,121.7 L310,122.2 L320,122.6 L330,123.1 L340,123.5 L350,123.9 L360,124.3 L370,124.6 L380,124.9 L390,125.2 L400,125.4 L410,125.6 L420,125.8 L430,125.9 L440,126.0 L450,126.0 L460,126.0 L470,126.0 L480,125.9 L490,125.7 L500,125.6 L510,125.4 L520,125.2 L530,124.9 L540,124.6 L550,124.2 L560,123.9 L570,123.5 L580,123.0 L590,122.6 L600,122.1 L610,121.6 L620,121.0 L630,120.5 L640,119.9 L650,119.3 L660,118.7 L670,118.1 L680,117.5 L690,116.9 L700,116.3 L710,115.6 L720,115.0 L730,114.4 L740,113.8 L750,113.2 L760,112.6 L770,112.0 L780,111.4 L790,110.9 L800,110.3 L810,109.8 L820,109.4 L830,108.9 L840,108.5 L850,108.1 L860,107.7 L870,107.4 L880,107.1 L890,106.8 L900,106.6 L910,106.4 L920,106.2 L930,106.1 L940,106.0 L950,106.0 L960,106.0 L970,106.0 L980,106.1 L990,106.3 L1000,106.4 L1010,106.6 L1020,106.8 L1030,107.1 L1040,107.4 L1050,107.8 L1060,108.1 L1070,108.5 L1080,109.0 L1090,109.4 L1100,109.9 L1110,110.4 L1120,111.0 L1130,111.5 L1140,112.1 L1150,112.7 L1160,113.3 L1170,113.9 L1180,114.5 L1190,115.1 L1200,115.7 L1210,116.4 L1220,117.0 L1230,117.6 L1240,118.2 L1250,118.8 L1260,119.4 L1270,120.0 L1280,120.6 L1290,121.1 L1300,121.7 L1310,122.2 L1320,122.6 L1330,123.1 L1340,123.5 L1350,123.9 L1360,124.3 L1370,124.6 L1380,124.9 L1390,125.2 L1400,125.4 L1410,125.6 L1420,125.8 L1430,125.9 L1440,126.0 L1450,126.0 L1460,126.0 L1470,126.0 L1480,125.9 L1490,125.7 L1500,125.6 L1510,125.4 L1520,125.2 L1530,124.9 L1540,124.6 L1550,124.2 L1560,123.9 L1570,123.5 L1580,123.0 L1590,122.6 L1600,122.1 L1610,121.6 L1620,121.0 L1630,120.5 L1640,119.9 L1650,119.3 L1660,118.7 L1670,118.1 L1680,117.5 L1690,116.9 L1700,116.3 L1710,115.6 L1720,115.0 L1730,114.4 L1740,113.8 L1750,113.2 L1760,112.6 L1770,112.0 L1780,111.4 L1790,110.9 L1800,110.3 L1810,109.8 L1820,109.4 L1830,108.9 L1840,108.5 L1850,108.1 L1860,107.7 L1870,107.4 L1880,107.1 L1890,106.8 L1900,106.6 L1910,106.4 L1920,106.2 L1930,106.1 L1940,106.0 L1950,106.0 L1960,106.0 L1970,106.0 L1980,106.1 L1990,106.3 L2000,106.4 L2000,150 L0,150 Z" fill="#ffffff" fill-opacity=".10"/>
-    <text class="p" x="500" y="56" text-anchor="middle" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="26" font-weight="700" fill="#ffffff">Let's build something useful.</text>
-    <text x="500" y="86" text-anchor="middle" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="15" fill="#b9d3ff">Open to full-time, part-time and contract work  ·  humphrey.tuvalabs.co.ke</text>
-  </g>
-<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpiMTg4MTZkNi03MzliLTQ1NGMtOGFjMC0xMmM0NzU3MWU1ZjUAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaCFLyfJt2OIiLdZBp1hxoIcAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo2MTBjMjBiYS04MWY1LTRiZTAtOWM5YS1kYzIxYzI0YWQ0OTVscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNo6Jjo2ufE0XLeuJAHMtJt5gAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFgg91vIfM68+Ng2zjiEbVlQo0v9RzpRzqUdkE2cUcvqObWkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaHu6/Imz2qI8sPIydEez7T4AAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIENo/9VJ5HHnNNnf7oszPICaE2kfGhc6K2mWwRDlv4C/ZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GSI4Zmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmIxODgxNmQ2LTczOWItNDU0Yy04YWMwLTEyYzQ3NTcxZTVmNS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmU5MGI2NGVhLWE3ZTEtNDAwZS04MzJiLWM4ZjZjMDdlM2Q3NnJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCD3W8h8zrz42DbOOIRtWVCjS/1HOlHOpR2QTZxRy+o5taJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggJoNNbTpheIvRwPnSQkSCC7kr19FIhBZhqdzkEh3SON6iY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggb9Iz5on5DdkSlDZYJWXVvqfVcEUT9zJ4DqOJuf8RkP90Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQBlkZSjC3qZirK7ge/9Q53C2Td9pYLpaK51b9eHZw1pWFeF93/vP8Xxh2AlYQFQJd2VJ44QNNPynjumxjiLkvWQ=</c2pa:manifest></metadata></svg>
+<p align="center">
+  <img src="assets/header.svg" alt="Humphrey Tuva Ngalla, Full-Stack Software Engineer and Founder of TUVA LABS" width="100%"/>
+</p>
+
+<p align="center">
+  <img src="assets/stack.svg" alt="Python, TypeScript, React, Next.js, Django, NestJS, Kotlin, Flutter, PostgreSQL, Redis, Supabase, Docker, Linux, M-Pesa Daraja, REST APIs, WebSockets" width="100%"/>
+</p>
+
+<p align="center">
+  📍 Nairobi, Kenya 🇰🇪 · Founder of <a href="https://tuvalabs.co.ke">TUVA LABS</a><br/>
+  Building production-ready software for businesses and organisations across education, e-commerce, fintech, nonprofit, and inventory management.
+</p>
+<p align="center"><img src="assets/divider.svg" alt="" width="100%"/></p>
+
+## 👋 About Me
+
+I design and build full-stack web and mobile software, taking products from requirements and architecture through deployment and ongoing maintenance. I like understanding the people, data, and workflows around a system before I write code.
+
+My experience spans:
+- 🎓 Student platforms and university services (UniDesk)
+- 🛒 Multi-vendor e-commerce marketplaces and online stores
+- 💳 M-Pesa payment integrations (STK Push, C2B, callbacks)
+- 📦 Inventory and POS systems
+- 📱 Mobile applications in Kotlin and Flutter
+- 🔗 REST APIs, authentication, and scalable backends
+
+<p align="center"><img src="assets/divider.svg" alt="" width="100%"/></p>
+
+## 🛠️ Tech Stack
+
+### Languages
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?logo=kotlin&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?logo=dart&logoColor=white)
+
+### Frontend
+![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white)
+![TailwindCSS](https://img.shields.io/badge/Tailwind-06B6D4?logo=tailwindcss&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
+
+### Backend
+![Django](https://img.shields.io/badge/Django-092E20?logo=django&logoColor=white)
+![DRF](https://img.shields.io/badge/Django_REST_Framework-092E20?logo=django&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?logo=nestjs&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?logo=prisma&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-000000?logo=jsonwebtokens&logoColor=white)
+
+### Mobile
+![Android](https://img.shields.io/badge/Android_(Kotlin)-3DDC84?logo=android&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white)
+
+### Databases & Storage
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?logo=redis&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?logo=supabase&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?logo=firebase&logoColor=black)
+![Cloudflare R2](https://img.shields.io/badge/Cloudflare_R2-F38020?logo=cloudflare&logoColor=white)
+
+### Payments
+![M-Pesa](https://img.shields.io/badge/M--Pesa_Daraja-00A651?logoColor=white)
+
+### Tools & Infrastructure
+![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
+
+<p align="center"><img src="assets/divider.svg" alt="" width="100%"/></p>
+
+## 🌍 Live Deployments
+
+| Project | Live URL |
+|---|---|
+| 🟢 UniDesk | [unidesk.co.ke](https://unidesk.co.ke) |
+| 🟢 Omora Marketplace | [omoramarketplace.com](https://omoramarketplace.com) |
+| 🟢 Imarika Foundation | [imarikafoundation.org](https://imarikafoundation.org) |
+| 🟢 TUVA LABS | [tuvalabs.co.ke](https://tuvalabs.co.ke) |
+| 🟢 AMOXHomes | [amoxhomes.com](https://amoxhomes.com) |
+| 🟢 Mindfulness Supplies | [mindfulnesssupplies.com](https://mindfulnesssupplies.com) |
+| 🟢 Hussein The Plug | [husseintheplug.com](https://husseintheplug.com) |
+| 🟢 Clock It Jewellery | [clockit-jewellery.netlify.app](https://clockit-jewellery.netlify.app) |
+| 🟢 SmartSeason | [smartseason-app.netlify.app](https://smartseason-app.netlify.app) |
+
+<p align="center"><img src="assets/divider.svg" alt="" width="100%"/></p>
+
+## 📦 Featured Projects
+
+| Project | Description | Stack | Repo | Live |
+|---|---|---|---|---|
+| **UniDesk** | Independent student platform used by Kenyatta University students: academic resources and past papers, AI assistant, timetable tools, student procedures, registrar letters, support chat, clubs, campus marketplace, and M-Pesa STK Push payments. Built solo. | Next.js · NestJS · Prisma · PostgreSQL · 🟢 Live | Private | [Live](https://unidesk.co.ke) |
+| **Omora** | Multi-vendor e-commerce marketplace with seller and admin portals, order management, coupons, logistics workflows, and live M-Pesa STK Push payments | Next.js · NestJS · Prisma · PostgreSQL · Redis · 🟢 Production | [GitHub](https://github.com/HumphreyTuva/omora) | [Live](https://omoramarketplace.com) |
+| **Mindfulness Supplies** | Multi-branch inventory, POS, stock transfers, and analytics for a live client business | React · Django REST Framework · SQLite · 🟢 Production | [GitHub](https://github.com/HumphreyTuva/mindfulness-supplies) | [Live](https://mindfulnesssupplies.com) |
+| **Clock It Jewellery** | Jewellery and watch store: M-Pesa till (STK Push) and cash checkout, Google sign-in, real-time chat, custom admin dashboard, back-in-stock email alerts, installable PWA; 28 backend tests | React · Vite · Django REST Framework · Channels (WebSockets) · 🟢 Live | [GitHub](https://github.com/HumphreyTuva/clockit-jewellery) | [Live](https://clockit-jewellery.netlify.app) |
+| **Hussein The Plug** | Electronics store for a Kenyan retailer: storefront with search and filtering, cart, wishlist, WhatsApp checkout, trade-in requests, and an admin dashboard for inventory, orders, customers, and analytics | React · TypeScript · Vite · Django REST Framework · 🟢 Live | [GitHub](https://github.com/HumphreyTuva/hussein-the-plug-ecommerce) | [Live](https://husseintheplug.com) |
+| **Moreala** | Mobile study app using the Method of Loci: students capture stop-by-stop photo walkthroughs of campus spaces with pinned notes, flashcards, and spaced repetition; M-Pesa STK Push payments | Flutter · Supabase · Cloudflare R2 · 🟢 Built | [GitHub](https://github.com/HumphreyTuva/moreala) | — |
+| **PesaIQ** | Android expense and budget tracker that turns M-Pesa SMS messages into categorised transactions, with analytics and CSV export | Kotlin · Android · Room · MVVM · 🟢 v1.0.0 APK release | [GitHub](https://github.com/HumphreyTuva/pesaiq) | — |
+| **RentTrack** | Rent-management app with M-Pesa Daraja payments, callback verification, duplicate-payment prevention, and reconciliation | M-Pesa Daraja · 🟢 Built | [GitHub](https://github.com/HumphreyTuva/renttrack) | — |
+| **WalkLess** | Rental and accommodation platform: listings, applications, image galleries, QR verification, PDF receipts | React · Django · 🔵 In development | [GitHub](https://github.com/HumphreyTuva/walkless) | — |
+| **AMOXHomes** | Housing and settlement platform for students and professionals in Malindi and Kilifi, Kenya | React · Django REST Framework · 🟢 Live | [GitHub](https://github.com/HumphreyTuva/amoxhomes-platform) | [Live](https://amoxhomes.com) |
+| **SmartSeason** | Agricultural field operations and reporting platform | Django REST Framework · React · SQLite · 🟢 Live | [GitHub](https://github.com/HumphreyTuva/smartseason) | [Live](https://smartseason-app.netlify.app) |
+| **Imarika Foundation** | Platform for a live mission-driven organisation | Django · React · PostgreSQL · 🟢 Production | Private | [Live](https://imarikafoundation.org) |
+| **Hope Educators** | School management and information platform | Django · Python · 🟢 Completed | [GitHub](https://github.com/HumphreyTuva/hope-educators) | — |
+
+**Also built:** Multi-Branch Inventory ERP (Django · React · PostgreSQL) · standalone M-Pesa STK Push module (React · Django) · KUCU Reconciliation (bank statement processing and reporting)
+
+<p align="center"><img src="assets/divider.svg" alt="" width="100%"/></p>
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=HumphreyTuva&theme=tokyonight&hide_border=true"/>
+</p>
+
+<p align="center"><img src="assets/divider.svg" alt="" width="100%"/></p>
+
+## 🌱 Currently Exploring
+
+System Design · Cloud Deployment · AI-Assisted Engineering
+
+<p align="center"><img src="assets/divider.svg" alt="" width="100%"/></p>
+
+## 🤝 Open To
+
+Full-time, part-time, and contract Software Engineering roles · Backend and API development · M-Pesa and payment integration projects · Remote opportunities
+
+<p align="center"><img src="assets/divider.svg" alt="" width="100%"/></p>
+
+## 📫 Get In Touch
+
+<p align="center">
+  <a href="https://linkedin.com/in/humphrey-tuva">
+    <img src="https://img.shields.io/badge/LinkedIn-humphrey--tuva-0A66C2?logo=linkedin&logoColor=white"/>
+  </a>
+  &nbsp;
+  <a href="https://humphrey.tuvalabs.co.ke">
+    <img src="https://img.shields.io/badge/Portfolio-humphrey.tuvalabs.co.ke-FF6B35"/>
+  </a>
+  &nbsp;
+  <a href="https://tuvalabs.co.ke">
+    <img src="https://img.shields.io/badge/TUVA_LABS-tuvalabs.co.ke-1A56DB"/>
+  </a>
+  &nbsp;
+  <a href="mailto:humphreytuva2001@gmail.com">
+    <img src="https://img.shields.io/badge/Email-humphreytuva2001@gmail.com-D14836?logo=gmail&logoColor=white"/>
+  </a>
+</p>
+
+<p align="center">
+  <img src="assets/footer.svg" alt="Let's build something useful. Open to full-time, part-time and contract work." width="100%"/>
+</p>
