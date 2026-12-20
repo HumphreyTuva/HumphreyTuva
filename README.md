@@ -82,6 +82,7 @@ My experience spans:
 | 🟢 AMOXHomes | [amoxhomes.com](https://amoxhomes.com) |
 | 🟢 Mindfulness Supplies | [mindfulnesssupplies.com](https://mindfulnesssupplies.com) |
 | 🟢 Hussein The Plug | [husseintheplug.com](https://husseintheplug.com) |
+| 🟢 Clock It Jewellery | [clockit-jewellery.netlify.app](https://clockit-jewellery.netlify.app) |
 | 🟢 SmartSeason | [smartseason-app.netlify.app](https://smartseason-app.netlify.app) |
 
 ---
@@ -93,8 +94,8 @@ My experience spans:
 | **UniDesk** | Independent student platform used by Kenyatta University students: academic resources and past papers, AI assistant, timetable tools, student procedures, registrar letters, support chat, clubs, campus marketplace, and M-Pesa STK Push payments. Built solo. | Next.js · NestJS · Prisma · PostgreSQL · 🟢 Live | Private | [Live](https://unidesk.co.ke) |
 | **Omora** | Multi-vendor e-commerce marketplace with seller and admin portals, order management, coupons, logistics workflows, and live M-Pesa STK Push payments | Next.js · NestJS · Prisma · PostgreSQL · Redis · 🟢 Production | [GitHub](https://github.com/HumphreyTuva/omora) | [Live](https://omoramarketplace.com) |
 | **Mindfulness Supplies** | Multi-branch inventory, POS, stock transfers, and analytics for a live client business | React · Django REST Framework · SQLite · 🟢 Production | [GitHub](https://github.com/HumphreyTuva/mindfulness-supplies) | [Live](https://mindfulnesssupplies.com) |
-| **Clock It Jewellery** | Jewellery and watch store: M-Pesa till (STK Push) and cash checkout, Google sign-in, real-time chat, custom admin dashboard, back-in-stock email alerts, installable PWA; 28 backend tests | React · Vite · Django REST Framework · Channels (WebSockets) · 🟢 Built | [GitHub](https://github.com/HumphreyTuva/clockit-jewellery) | — |
-| **Hussein The Plug** | Electronics store for a Kenyan retailer: storefront with search and filtering, cart, wishlist, WhatsApp checkout, trade-in requests, and an admin dashboard for inventory, orders, customers, and analytics | React · TypeScript · Vite · Django REST Framework · 🟢 Live | — | [Live](https://husseintheplug.com) |
+| **Clock It Jewellery** | Jewellery and watch store: M-Pesa till (STK Push) and cash checkout, Google sign-in, real-time chat, custom admin dashboard, back-in-stock email alerts, installable PWA; 28 backend tests | React · Vite · Django REST Framework · Channels (WebSockets) · 🟢 Live | [GitHub](https://github.com/HumphreyTuva/clockit-jewellery) | [Live](https://clockit-jewellery.netlify.app) |
+| **Hussein The Plug** | Electronics store for a Kenyan retailer: storefront with search and filtering, cart, wishlist, WhatsApp checkout, trade-in requests, and an admin dashboard for inventory, orders, customers, and analytics | React · TypeScript · Vite · Django REST Framework · 🟢 Live | [GitHub](https://github.com/HumphreyTuva/hussein-the-plug-ecommerce) | [Live](https://husseintheplug.com) |
 | **Moreala** | Mobile study app using the Method of Loci: students capture stop-by-stop photo walkthroughs of campus spaces with pinned notes, flashcards, and spaced repetition; M-Pesa STK Push payments | Flutter · Supabase · Cloudflare R2 · 🟢 Built | [GitHub](https://github.com/HumphreyTuva/moreala) | — |
 | **PesaIQ** | Android expense and budget tracker that turns M-Pesa SMS messages into categorised transactions, with analytics and CSV export | Kotlin · Android · Room · MVVM · 🟢 v1.0.0 APK release | [GitHub](https://github.com/HumphreyTuva/pesaiq) | — |
 | **RentTrack** | Rent-management app with M-Pesa Daraja payments, callback verification, duplicate-payment prevention, and reconciliation | M-Pesa Daraja · 🟢 Built | [GitHub](https://github.com/HumphreyTuva/renttrack) | — |
