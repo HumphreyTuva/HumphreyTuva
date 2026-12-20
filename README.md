@@ -1,16 +1,13 @@
-<p align="center">
-  <img src="assets/header.svg" alt="Humphrey Tuva Ngalla, Full-Stack Software Engineer and Founder of TUVA LABS" width="100%"/>
-</p>
+<h1 align="center">Hi 👋, I'm Humphrey Tuva Ngalla</h1>
 
-<p align="center">
-  <img src="assets/stack.svg" alt="Python, TypeScript, React, Next.js, Django, NestJS, Kotlin, Flutter, PostgreSQL, Redis, Supabase, Docker, Linux, M-Pesa Daraja, REST APIs, WebSockets" width="100%"/>
-</p>
+<h3 align="center">Full-Stack Software Engineer · React · Next.js · Django · NestJS · Kotlin</h3>
 
 <p align="center">
   📍 Nairobi, Kenya 🇰🇪 · Founder of <a href="https://tuvalabs.co.ke">TUVA LABS</a><br/>
   Building production-ready software for businesses and organisations across education, e-commerce, fintech, nonprofit, and inventory management.
 </p>
-<p align="center"><img src="assets/divider.svg" alt="" width="100%"/></p>
+
+---
 
 ## 👋 About Me
 
@@ -24,7 +21,7 @@ My experience spans:
 - 📱 Mobile applications in Kotlin and Flutter
 - 🔗 REST APIs, authentication, and scalable backends
 
-<p align="center"><img src="assets/divider.svg" alt="" width="100%"/></p>
+---
 
 ## 🛠️ Tech Stack
 
@@ -72,7 +69,7 @@ My experience spans:
 ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
 
-<p align="center"><img src="assets/divider.svg" alt="" width="100%"/></p>
+---
 
 ## 🌍 Live Deployments
 
@@ -88,7 +85,7 @@ My experience spans:
 | 🟢 Clock It Jewellery | [clockit-jewellery.netlify.app](https://clockit-jewellery.netlify.app) |
 | 🟢 SmartSeason | [smartseason-app.netlify.app](https://smartseason-app.netlify.app) |
 
-<p align="center"><img src="assets/divider.svg" alt="" width="100%"/></p>
+---
 
 ## 📦 Featured Projects
 
@@ -110,7 +107,7 @@ My experience spans:
 
 **Also built:** Multi-Branch Inventory ERP (Django · React · PostgreSQL) · standalone M-Pesa STK Push module (React · Django) · KUCU Reconciliation (bank statement processing and reporting)
 
-<p align="center"><img src="assets/divider.svg" alt="" width="100%"/></p>
+---
 
 ## 📊 GitHub Stats
 
@@ -118,19 +115,19 @@ My experience spans:
   <img src="https://streak-stats.demolab.com?user=HumphreyTuva&theme=tokyonight&hide_border=true"/>
 </p>
 
-<p align="center"><img src="assets/divider.svg" alt="" width="100%"/></p>
+---
 
 ## 🌱 Currently Exploring
 
 System Design · Cloud Deployment · AI-Assisted Engineering
 
-<p align="center"><img src="assets/divider.svg" alt="" width="100%"/></p>
+---
 
 ## 🤝 Open To
 
 Full-time, part-time, and contract Software Engineering roles · Backend and API development · M-Pesa and payment integration projects · Remote opportunities
 
-<p align="center"><img src="assets/divider.svg" alt="" width="100%"/></p>
+---
 
 ## 📫 Get In Touch
 
@@ -150,8 +147,4 @@ Full-time, part-time, and contract Software Engineering roles · Backend and API
   <a href="mailto:humphreytuva2001@gmail.com">
     <img src="https://img.shields.io/badge/Email-humphreytuva2001@gmail.com-D14836?logo=gmail&logoColor=white"/>
   </a>
-</p>
-
-<p align="center">
-  <img src="assets/footer.svg" alt="Let's build something useful. Open to full-time, part-time and contract work." width="100%"/>
 </p>
